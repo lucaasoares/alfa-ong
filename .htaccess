@@ -1,0 +1,14 @@
+# Protege config.php
+<Files "config.php">
+  Require all denied
+</Files>
+<Files "config.example.php">
+  Require all denied
+</Files>
+<Files "install.sql">
+  Require all denied
+</Files>
+
+# URLs amigáveis para posts: /post/meu-slug
+RewriteEngine On
+RewriteRule ^post/([a-zA-Z0-9\-]+)/?$ post.php?slug=$1 [L,QSA]

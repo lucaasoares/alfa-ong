@@ -1,0 +1,10 @@
+# Bloqueia listagem
+Options -Indexes
+
+# Só permite acesso a imagens
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|svg)$">
+  Require all granted
+</FilesMatch>
+<FilesMatch "\.(php|phtml|phar|pl|py|cgi|sh)$">
+  Require all denied
+</FilesMatch>
